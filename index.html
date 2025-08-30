@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Personal website and resume of Your Name" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Your Name</h1>
+    <p class="subtitle">Data Scientist · ML | City, State · <a href="mailto:you@email.com">you@email.com</a> · <a href="https://www.linkedin.com/in/yourhandle">LinkedIn</a> · <a href="https://github.com/yourhandle">GitHub</a></p>
+    <a class="button" href="resume.pdf" target="_blank" rel="noopener">Download Résumé (PDF)</a>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>About</h2>
+      <p>Short 2–3 sentence bio about your background and what you’re working on.</p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <ul class="cards">
+        <li class="card">
+          <h3>Project One</h3>
+          <p>One-sentence problem/impact statement. <a href="https://github.com/yourhandle/project-one">Code</a> · <a href="#">Demo</a></p>
+          <ul class="tags"><li>Python</li><li>SQL</li><li>Visualization</li></ul>
+        </li>
+        <li class="card">
+          <h3>Project Two</h3>
+          <p>What it does and why it matters. <a href="https://github.com/yourhandle/project-two">Code</a></p>
+          <ul class="tags"><li>ML</li><li>Recsys</li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Publications / Writing</h2>
+      <ul>
+        <li><a href="#">Title of article/paper</a> — venue, year</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Best way to reach me is email. I’m open to opportunities in <strong>Data Science / ML</strong> and enjoy building <strong>analytics & visualization</strong> tools.</p>
+    </section>
+  </main>
+
+  <footer class="container">
+    <p>&copy; <span id="year"></span> Your Name.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
