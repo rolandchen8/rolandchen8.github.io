@@ -3,58 +3,164 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Your Name — Portfolio</title>
-  <meta name="description" content="Personal website and resume of Your Name" />
-  <link rel="stylesheet" href="styles.css" />
+  <title>Mengzhen Chen — Personal Website</title>
+  <meta name="description" content="Personal website and résumé of Mengzhen Chen" />
+  <style>
+    :root{
+      --bg:#0b0c10; --fg:#e8e8e8; --muted:#c8c8c8; --accent:#7dd3fc; --card:#121318; --border:#1e2027;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+    a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+    .container{max-width:900px;margin:0 auto;padding:2rem 1rem}
+    header h1{margin:0;font-size:2.2rem}
+    .subtitle{color:var(--muted);margin:.25rem 0 1rem}
+    .btn{display:inline-block;background:var(--accent);color:#001018;padding:.6rem 1rem;border-radius:.6rem;font-weight:600;margin:.3rem 0}
+    h2{margin-top:2rem;border-bottom:1px solid var(--border);padding-bottom:.4rem}
+    .grid{display:grid;grid-template-columns:1fr;gap:1rem}
+    @media(min-width:720px){.grid-2{grid-template-columns:1fr 1fr}}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:1rem;padding:1rem}
+    ul{margin:.5rem 0 0 1rem}
+    .tags{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin:.6rem 0 0}
+    .tags li{border:1px solid var(--border);padding:.15rem .5rem;border-radius:999px;color:var(--muted);font-size:.85rem}
+    footer{color:var(--muted);border-top:1px solid var(--border);margin-top:2rem}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace}
+  </style>
 </head>
 <body>
   <header class="container">
-    <h1>Your Name</h1>
-    <p class="subtitle">Data Scientist · ML | City, State · <a href="mailto:you@email.com">you@email.com</a> · <a href="https://www.linkedin.com/in/yourhandle">LinkedIn</a> · <a href="https://github.com/yourhandle">GitHub</a></p>
-    <a class="button" href="resume.pdf" target="_blank" rel="noopener">Download Résumé (PDF)</a>
+    <h1>Mengzhen Chen</h1>
+    <p class="subtitle">Aerospace • Robotics • Data/ML — Atlanta, GA</p>
+    <p class="subtitle">
+      <a href="mailto:roland.mzchen@gmail.com">roland.mzchen@gmail.com</a> ·
+      <a href="https://www.linkedin.com/in/mengzhen-chen-606bb1a4/">LinkedIn</a>
+    </p>
+    <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Download Résumé (PDF)</a>
   </header>
 
   <main class="container">
     <section>
       <h2>About</h2>
-      <p>Short 2–3 sentence bio about your background and what you’re working on.</p>
+      <p>
+        Ph.D. in Aerospace Engineering (Georgia Tech) with experience across computational aerodynamics,
+        robotics, and data/ML. Currently a Technical Fellow at UPS ATG working on simulation, computer vision,
+        and analytics for large-scale logistics systems.
+      </p>
     </section>
 
     <section>
-      <h2>Projects</h2>
-      <ul class="cards">
-        <li class="card">
-          <h3>Project One</h3>
-          <p>One-sentence problem/impact statement. <a href="https://github.com/yourhandle/project-one">Code</a> · <a href="#">Demo</a></p>
-          <ul class="tags"><li>Python</li><li>SQL</li><li>Visualization</li></ul>
-        </li>
-        <li class="card">
-          <h3>Project Two</h3>
-          <p>What it does and why it matters. <a href="https://github.com/yourhandle/project-two">Code</a></p>
-          <ul class="tags"><li>ML</li><li>Recsys</li></ul>
-        </li>
+      <h2>Experience</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>UPS – ATG Technical Fellow</strong> <span class="mono">09/2023 – present</span>
+          <ul>
+            <li>Lead PoC to proactively monitor packages via sensor + scanning data; integrated analysis and visualization.</li>
+            <li>Co-developed trailer-inspection CV model; led data augmentation with NVIDIA Omniverse for edge cases.</li>
+            <li>Built simulation modules for trailer schedule prediction; led visualization and validation.</li>
+            <li>Defined quality criteria for “delivery photo AI” labeling; contributed to building-twin volume forecasting.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>UPS – Robotics Technical Fellow</strong> <span class="mono">08/2022 – 04/2023</span>
+          <ul>
+            <li>PoC simulating operations at a simplified UPS facility demonstrating autonomous system benefits.</li>
+            <li>Built CV-based tag detection PoC for efficient unloading/loading operations.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Georgia Tech – Graduate Research Assistant</strong> <span class="mono">07/2021 – 08/2022</span>
+          <ul>
+            <li>Contributed to an MDAO framework for Over‑Wing Nacelle (OWN) concepts; mission analysis and fuel burn.</li>
+            <li>Developed low‑fidelity methods to estimate Active Subspaces of high‑fidelity data.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Uber – Mechanical Engineering Intern</strong> <span class="mono">05/2019 – 08/2019</span>
+          <ul>
+            <li>3D unsteady high‑fidelity CFD for rotor‑wing interaction using Ansys Fluent; advised design implications.</li>
+            <li>Built a reusable workflow for aeroacoustics analysis.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul>
+        <li><strong>Georgia Institute of Technology</strong> — Ph.D., Aerospace Engineering <span class="mono">(2017–2024)</span></li>
+        <li><strong>Georgia Institute of Technology</strong> — M.S., Computational Science & Engineering <span class="mono">(2018–2023)</span></li>
+        <li><strong>Georgia Institute of Technology</strong> — M.S., Aerospace Engineering <span class="mono">(2014–2016)</span></li>
+        <li><strong>Shanghai Jiao Tong University</strong> — B.S., Aeronautics & Astronautics Engineering <span class="mono">(2010–2014)</span></li>
       </ul>
     </section>
 
     <section>
-      <h2>Publications / Writing</h2>
+      <h2>Selected Projects</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <strong>Over‑Wing Nacelle Integration Analysis</strong> <span class="mono">2017</span>
+          <ul>
+            <li>Through‑Flow Nacelle model to study nacelle location effects on drag; CRM mesh sensitivity & aero‑propulsive coupling.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Supersonic Aircraft Modeling & Assessment</strong> <span class="mono">2018–2021</span>
+          <ul>
+            <li>Automated Python framework to evaluate thousands of designs; contributed to CFD‑assisted shape optimization.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Multidisciplinary Design of OWN Aircraft</strong> <span class="mono">2021–2022</span>
+          <ul>
+            <li>Active Subspace with surrogate models; multi‑fidelity CFD to generate training/validation datasets.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>NURBS‑based Terrain Model</strong> <span class="mono">2018</span>
+          <ul>
+            <li>3D NURBS surface approximation from satellite point clouds; mapping & visualization for UAV exploration.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Ph.D. Thesis: Robust Autonomous Navigation</strong> <span class="mono">2019–2024</span>
+          <ul>
+            <li>Visual SLAM for motion‑blur/low‑light; synthetic blurry dataset via physics‑based simulation; UQ for SLAM uncertainty.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Publications (selected)</h2>
       <ul>
-        <li><a href="#">Title of article/paper</a> — venue, year</li>
+        <li>Choi, Y., <strong>Chen, M.</strong>, et al. (2019). Multi‑UAV Trajectory Optimization using NURBS‑Based Terrain Model. <em>J. Intelligent & Robotic Systems</em>.</li>
+        <li>Xie, J., <strong>Chen, M.</strong>, et al. (2021). Multi‑Fidelity Aerodynamic Analysis for Transonic Transport Design. <em>AIAA Aviation 2021</em>.</li>
+        <li>Xie, J., <strong>Chen, M.</strong>, et al. (2019). Integrated Sizing & Optimization of Hybrid Wing Body Aircraft. <em>AIAA Aviation 2019</em>.</li>
+        <li>Renganathan, A., <strong>Chen, M.</strong>, et al. (2018). Sensitivity of Aero‑Propulsive Coupling for OWN Concepts. <em>AIAA SciTech 2018</em>.</li>
+        <li>Mufti, B., <strong>Chen, M.</strong>, et al. (2022). Multi‑Fidelity Approximation of Active Subspace. <em>AIAA Aviation 2022</em>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>C++</li><li>Python</li><li>Java</li><li>Linux</li>
+        <li>OpenCV</li><li>NumPy</li><li>Pandas</li><li>scikit‑learn</li><li>Matplotlib</li>
+        <li>OpenMDAO</li><li>MATLAB</li><li>STAR‑CCM+</li><li>SolidWorks</li><li>AutoCAD</li>
+        <li>VSCode</li><li>PyCharm</li><li>Eclipse</li><li>MS Office</li>
       </ul>
     </section>
 
     <section>
       <h2>Contact</h2>
-      <p>Best way to reach me is email. I’m open to opportunities in <strong>Data Science / ML</strong> and enjoy building <strong>analytics & visualization</strong> tools.</p>
+      <p>Best way to reach me: <a href="mailto:roland.mzchen@gmail.com">roland.mzchen@gmail.com</a>. I’m open to roles in Data Science / ML, robotics, and simulation/analytics.</p>
     </section>
   </main>
 
   <footer class="container">
-    <p>&copy; <span id="year"></span> Your Name.</p>
+    <p>&copy; <span id="year"></span> Mengzhen Chen</p>
   </footer>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
+  <script>document.getElementById('year').textContent=new Date().getFullYear()</script>
 </body>
 </html>
